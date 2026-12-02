@@ -1,1 +1,0 @@
-# trabalho-de-inform-tica-
